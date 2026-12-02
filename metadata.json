@@ -1,0 +1,6 @@
+{
+  "name": "OSI 3D Lab",
+  "description": "Interactive 3D OSI Model Simulator and Virtual Computer Networking Laboratory with bilingual English/Hindi learning, encapsulation simulation, topology builder, troubleshooting, and assessments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
